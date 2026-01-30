@@ -1,0 +1,594 @@
+[
+  {
+    "message_id": "MSG01",
+    "conversation_id": "CONV01",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T14:00:00Z",
+    "message_text": "Initiate Phase Two immediately. All assets must be cleared from the site by dawn. Failure is not an option. (Commands & Directives 1.8, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG02",
+    "conversation_id": "CONV01",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T14:01:30Z",
+    "message_text": "The transfer is set for 0300 hours. Use the secured offshore account for the initial deposit, code: Obsidian-7. Confirm receipt. (Financial 1.6, Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG03",
+    "conversation_id": "CONV01",
+    "sender": "Alpha",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T14:02:45Z",
+    "message_text": "Locate the primary artifact and secure transport. Any interference must be dealt with swiftly and completely. Do not leave a trace. (Commands 1.8, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG04",
+    "conversation_id": "CONV02",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T14:15:10Z",
+    "message_text": "Prep the heavy transport vehicles. We need secure routes ready by 0200. Double-check all manifests. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG05",
+    "conversation_id": "CONV02",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T14:16:05Z",
+    "message_text": "Source the specialized crating materials. We require four large, climate-controlled units by midnight. Use the usual vendor. (Resources 0.7)"
+  },
+  {
+    "message_id": "MSG06",
+    "conversation_id": "CONV02",
+    "sender": "Delta",
+    "receiver": "Gus",
+    "timestamp": "2025-10-11T14:17:30Z",
+    "message_text": "Confirm the extraction team is fully equipped. Get the necessary tools and supplies for the dig site now. (Resources 0.7)"
+  },
+  {
+    "message_id": "MSG07",
+    "conversation_id": "CONV03",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T14:30:00Z",
+    "message_text": "Transport prepped and fueled. Route mapping complete. Awaiting final coordinates. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG08",
+    "conversation_id": "CONV03",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T14:31:15Z",
+    "message_text": "Crating units ordered. Delivery confirmed for 2300. Everything is proceeding as planned. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG09",
+    "conversation_id": "CONV03",
+    "sender": "Gus",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T14:32:05Z",
+    "message_text": "Equipment secured. Extraction team is on standby. We are ready to move. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG10",
+    "conversation_id": "CONV04",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T15:00:00Z",
+    "message_text": "The authorities are restless. Use the fallback route if there is any sign of trouble. Keep the asset safe at all costs. (Secrecy 1.2, Commands 1.8)"
+  },
+  {
+    "message_id": "MSG11",
+    "conversation_id": "CONV05",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T15:10:40Z",
+    "message_text": "Change of plans: use the mountain route. Ensure all communication is encrypted end-to-end. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG12",
+    "conversation_id": "CONV06",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T15:12:05Z",
+    "message_text": "We need more specialized protective gear for handling the relic. Acquire it immediately. (Resources 0.7)"
+  },
+  {
+    "message_id": "MSG13",
+    "conversation_id": "CONV07",
+    "sender": "Delta",
+    "receiver": "Gus",
+    "timestamp": "2025-10-11T15:13:20Z",
+    "message_text": "The target coordinates are updated. Move to Grid C-4. Be precise and quick. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG14",
+    "conversation_id": "CONV08",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T15:25:00Z",
+    "message_text": "Confirmed mountain route is clear. Encrypted comms active. Ready for deployment. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG15",
+    "conversation_id": "CONV09",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T15:26:15Z",
+    "message_text": "Protective gear acquisition underway. ETA 30 minutes. Should I grab coffee? (Reporting 0.5, Normal)"
+  },
+  {
+    "message_id": "MSG16",
+    "conversation_id": "CONV10",
+    "sender": "Gus",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T15:27:05Z",
+    "message_text": "Grid C-4 acknowledged. Team is mobile. Any chance of rain tonight? (Reporting 0.5, Normal)"
+  },
+  {
+    "message_id": "MSG17",
+    "conversation_id": "CONV11",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T16:00:00Z",
+    "message_text": "Authorize payment release $250k upon extraction. Any delays will result in severe consequences. I need this done. (Financial 1.6, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG18",
+    "conversation_id": "CONV12",
+    "sender": "Charlie",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T16:15:30Z",
+    "message_text": "Alpha is impatient. We need to push the teams harder. Everything is on us now. (Normal)"
+  },
+  {
+    "message_id": "MSG19",
+    "conversation_id": "CONV13",
+    "sender": "Bravo",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T16:16:05Z",
+    "message_text": "Received Alpha's orders. Get the artifact to the designated drop point by 0400, no excuses. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG20",
+    "conversation_id": "CONV14",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T16:17:30Z",
+    "message_text": "Update the security protocols for the holding location. I'll send the new access codes shortly. (Resources 0.7)"
+  },
+  {
+    "message_id": "MSG21",
+    "conversation_id": "CONV15",
+    "sender": "Delta",
+    "receiver": "Hank",
+    "timestamp": "2025-10-11T16:18:40Z",
+    "message_text": "Monitor local police frequencies. Report any unusual activity immediately. Stay invisible. (Secrecy 1.2, Resources 0.7)"
+  },
+  {
+    "message_id": "MSG22",
+    "conversation_id": "CONV16",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T16:30:00Z",
+    "message_text": "Security updates are noted. I'm standing by for the new codes. Everything is stable here. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG23",
+    "conversation_id": "CONV17",
+    "sender": "Hank",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T16:31:15Z",
+    "message_text": "Frequency sweep initiated. Quiet so far. I saw a cat cross the street earlier. (Reporting 0.5, Normal)"
+  },
+  {
+    "message_id": "MSG24",
+    "conversation_id": "CONV18",
+    "sender": "Alpha",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T17:00:00Z",
+    "message_text": "Send me a live feed of the extraction point. I require constant visual confirmation until it's secure. (Commands 1.8, Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG25",
+    "conversation_id": "CONV19",
+    "sender": "Delta",
+    "receiver": "Alpha",
+    "timestamp": "2025-10-11T17:05:00Z",
+    "message_text": "Working on the feed now. ETA 5 minutes. (Low Value Report)"
+  },
+  {
+    "message_id": "MSG26",
+    "conversation_id": "CONV20",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T17:10:00Z",
+    "message_text": "Increase the surveillance budget. The cost doesn't matter, only the result. Get me what I need. (Financial 1.6, Commands 1.8)"
+  },
+  {
+    "message_id": "MSG27",
+    "conversation_id": "CONV21",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T17:20:20Z",
+    "message_text": "Need detailed schematics of the transport vessel's cargo bay. Update the loading plan for maximum stability. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG28",
+    "conversation_id": "CONV22",
+    "sender": "Charlie",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T17:21:40Z",
+    "message_text": "Make sure everyone follows the cover story precisely. We can't afford any slip-ups. (Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG29",
+    "conversation_id": "CONV23",
+    "sender": "Delta",
+    "receiver": "Gus",
+    "timestamp": "2025-10-11T17:23:05Z",
+    "message_text": "The Mastermind wants a live feed. Set up the satellite uplink now. Move! (Commands 1.8, Resources 0.7)"
+  },
+  {
+    "message_id": "MSG30",
+    "conversation_id": "CONV24",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T17:35:00Z",
+    "message_text": "Schematics sent. Loading plan updated. The vessel is almost ready. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG31",
+    "conversation_id": "CONV25",
+    "sender": "Gus",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T17:36:15Z",
+    "message_text": "Satellite link established. Testing connection now. Should be good to go. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG32",
+    "conversation_id": "CONV26",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T18:00:00Z",
+    "message_text": "I expect results, not excuses. The final payment depends on the successful delivery. No one betrays me and walks away. (Threats 1.5, Financial 1.6)"
+  },
+  {
+    "message_id": "MSG33",
+    "conversation_id": "CONV27",
+    "sender": "Charlie",
+    "receiver": "Alpha",
+    "timestamp": "2025-10-11T18:05:00Z",
+    "message_text": "Acknowledged. Progress is steady. No issues so far. (Low Value Report)"
+  },
+  {
+    "message_id": "MSG34",
+    "conversation_id": "CONV28",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T18:15:30Z",
+    "message_text": "We need additional security personnel at the interim storage location. Recruit them discreetly. (Resources 0.7)"
+  },
+  {
+    "message_id": "MSG35",
+    "conversation_id": "CONV29",
+    "sender": "Delta",
+    "receiver": "Hank",
+    "timestamp": "2025-10-11T18:16:45Z",
+    "message_text": "Secure the perimeter of the dig site. No one gets in or out without authorization. (Commands 1.8, Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG36",
+    "conversation_id": "CONV30",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T18:18:00Z",
+    "message_text": "Is the decoy package ready? We need a believable distraction if things go south. (Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG37",
+    "conversation_id": "CONV31",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T18:30:00Z",
+    "message_text": "Recruitment for security is underway. Two reliable contacts are confirmed. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG38",
+    "conversation_id": "CONV32",
+    "sender": "Hank",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T18:31:15Z",
+    "message_text": "Perimeter secured. The area is locked down tight. Just waiting for the word. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG39",
+    "conversation_id": "CONV33",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T18:32:05Z",
+    "message_text": "Decoy package is prepped and sealed. Ready for deployment on your command. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG40",
+    "conversation_id": "CONV34",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T19:00:00Z",
+    "message_text": "Final warning: I want absolute radio silence from all non-essential personnel until the drop-off is complete. Any noise is a vulnerability. (Secrecy 1.2, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG41",
+    "conversation_id": "CONV35",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T19:10:40Z",
+    "message_text": "Radio silence until 0400. Relay this to everyone. Use only burst transmission if absolutely necessary. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG42",
+    "conversation_id": "CONV36",
+    "sender": "Delta",
+    "receiver": "Gus",
+    "timestamp": "2025-10-11T19:12:05Z",
+    "message_text": "Extraction is scheduled for 0100. Be ready to move the moment the relic is unearthed. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG43",
+    "conversation_id": "CONV37",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T19:13:20Z",
+    "message_text": "The buyer needs a photo of the item upon retrieval. Prepare the equipment for high-quality, immediate capture. (Resources 0.7)"
+  },
+  {
+    "message_id": "MSG44",
+    "conversation_id": "CONV38",
+    "sender": "Alpha",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T20:00:00Z",
+    "message_text": "Transfer the funds for immediate expenses into the Caiman account. Use the code word 'Artifact'. Confirm when done. (Financial 1.6, Commands 1.8)"
+  },
+  {
+    "message_id": "MSG45",
+    "conversation_id": "CONV39",
+    "sender": "Delta",
+    "receiver": "Alpha",
+    "timestamp": "2025-10-11T20:05:00Z",
+    "message_text": "Transfer in process. Should clear within 10 minutes. (Low Value Report)"
+  },
+  {
+    "message_id": "MSG46",
+    "conversation_id": "CONV40",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T20:15:30Z",
+    "message_text": "Is the transport insured under the false company name? Compliance is vital. (Financial 1.6, Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG47",
+    "conversation_id": "CONV41",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T20:16:45Z",
+    "message_text": "I need a full inventory of the excavation tools before they leave the site. Make sure nothing is left behind. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG48",
+    "conversation_id": "CONV42",
+    "sender": "Delta",
+    "receiver": "Hank",
+    "timestamp": "2025-10-11T20:18:00Z",
+    "message_text": "Confirm all extraction staff understand the urgency and the need for absolute silence. Tell them what's at stake. (Commands 1.8, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG49",
+    "conversation_id": "CONV43",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T20:30:00Z",
+    "message_text": "Insurance policy confirmed under 'Global Imports LLC'. All paperwork is in order. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG50",
+    "conversation_id": "CONV44",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T20:31:15Z",
+    "message_text": "Inventory checklist is complete. All tools accounted for. I'm taking a short break. (Reporting 0.5, Normal)"
+  },
+  {
+    "message_id": "MSG51",
+    "conversation_id": "CONV45",
+    "sender": "Hank",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T20:32:05Z",
+    "message_text": "Staff briefed. They understand the severity of failure. No one is talking. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG52",
+    "conversation_id": "CONV46",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T21:00:00Z",
+    "message_text": "The drop zone coordinates are changing to Pier 7. Burn the old plans. Only Pier 7. (Commands 1.8, Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG53",
+    "conversation_id": "CONV47",
+    "sender": "Charlie",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T21:10:40Z",
+    "message_text": "New drop zone: Pier 7. Update your logistics immediately. Destroy all mention of the previous location. (Logistics 0.8, Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG54",
+    "conversation_id": "CONV48",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T21:12:05Z",
+    "message_text": "Verify the Pier 7 docking time with the contact. We must be precise. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG55",
+    "conversation_id": "CONV49",
+    "sender": "Delta",
+    "receiver": "Gus",
+    "timestamp": "2025-10-11T21:13:20Z",
+    "message_text": "New destination is Pier 7. Ensure your transport route is updated and secured. No delays. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG56",
+    "conversation_id": "CONV50",
+    "sender": "Alpha",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T22:00:00Z",
+    "message_text": "Did the funds clear? I need confirmation now. I hate waiting. (Financial 1.6, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG57",
+    "conversation_id": "CONV51",
+    "sender": "Delta",
+    "receiver": "Alpha",
+    "timestamp": "2025-10-11T22:05:00Z",
+    "message_text": "Funds are cleared and available. Transfer successful. (Low Value Report)"
+  },
+  {
+    "message_id": "MSG58",
+    "conversation_id": "CONV52",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T22:15:30Z",
+    "message_text": "Acquire a local burner phone for the final communication window. Don't use your own device. (Resources 0.7, Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG59",
+    "conversation_id": "CONV53",
+    "sender": "Delta",
+    "receiver": "Hank",
+    "timestamp": "2025-10-11T22:16:45Z",
+    "message_text": "The Mastermind is watching closely. Don't mess this up. One mistake and we all pay. (Threats 1.5)"
+  },
+  {
+    "message_id": "MSG60",
+    "conversation_id": "CONV54",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T22:18:00Z",
+    "message_text": "Confirm the weight and dimensions one last time. It needs to match the manifest exactly for the customs scan. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG61",
+    "conversation_id": "CONV55",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T22:30:00Z",
+    "message_text": "Weight verified: $450\text{kg}$. Dimensions matched. Everything is by the book. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG62",
+    "conversation_id": "CONV56",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T22:31:15Z",
+    "message_text": "Burner phone acquired and activated. Ready for the final call. I'm going to grab a sandwich. (Reporting 0.5, Normal)"
+  },
+  {
+    "message_id": "MSG63",
+    "conversation_id": "CONV57",
+    "sender": "Hank",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T22:32:05Z",
+    "message_text": "Understood. No mistakes. We are locked on target and focused. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG64",
+    "conversation_id": "CONV58",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T23:00:00Z",
+    "message_text": "If the operation is compromised, activate Protocol Chimera and disappear. Leave nothing behind. (Commands 1.8, Threats 1.5)"
+  },
+  {
+    "message_id": "MSG65",
+    "conversation_id": "CONV59",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T23:01:30Z",
+    "message_text": "Final instruction: Double the bonus for successful delivery by 0400. The cost is justified. (Financial 1.6)"
+  },
+  {
+    "message_id": "MSG66",
+    "conversation_id": "CONV60",
+    "sender": "Alpha",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T23:02:45Z",
+    "message_text": "Check your encrypted channel for final details on the handover code. Use it precisely. (Secrecy 1.2)"
+  },
+  {
+    "message_id": "MSG67",
+    "conversation_id": "CONV61",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2025-10-11T23:15:10Z",
+    "message_text": "Chimera protocol is the last resort. Move with extreme caution. (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG68",
+    "conversation_id": "CONV62",
+    "sender": "Charlie",
+    "receiver": "Finn",
+    "timestamp": "2025-10-11T23:16:05Z",
+    "message_text": "Bonus is confirmed. Let the team know. We need a perfect run now. (Normal)"
+  },
+  {
+    "message_id": "MSG69",
+    "conversation_id": "CONV63",
+    "sender": "Delta",
+    "receiver": "Gus",
+    "timestamp": "2025-10-11T23:17:30Z",
+    "message_text": "Final handover code is confirmed. Extraction starts in 45 minutes. Get ready! (Logistics 0.8)"
+  },
+  {
+    "message_id": "MSG70",
+    "conversation_id": "CONV64",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T23:30:00Z",
+    "message_text": "Proceeding with caution. No signs of trouble yet. We are en route. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG71",
+    "conversation_id": "CONV65",
+    "sender": "Finn",
+    "receiver": "Charlie",
+    "timestamp": "2025-10-11T23:31:15Z",
+    "message_text": "Team notified of the bonus. Morale is high. We're on schedule. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG72",
+    "conversation_id": "CONV66",
+    "sender": "Gus",
+    "receiver": "Delta",
+    "timestamp": "2025-10-11T23:32:05Z",
+    "message_text": "Standing by for extraction signal. Everything is in place. (Reporting 0.5)"
+  },
+  {
+    "message_id": "MSG73",
+    "conversation_id": "CONV67",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2025-10-11T23:50:00Z",
+    "message_text": "Be ready to confirm the final transaction. My contact will signal with 'Phoenix'. (Financial 1.6, Commands 1.8)"
+  },
+  {
+    "message_id": "MSG74",
+    "conversation_id": "CONV68",
+    "sender": "Bravo",
+    "receiver": "Alpha",
+    "timestamp": "2025-10-11T23:55:00Z",
+    "message_text": "Acknowledged. Awaiting 'Phoenix' signal. (Low Value Report)"
+  }
+]

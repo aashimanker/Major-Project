@@ -1,0 +1,602 @@
+[
+  {
+    "message_id": "cy_001",
+    "conversation_id": "cy_001",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:00:00Z",
+    "message_text": "You need to get the job done now. Confirm the payment has been transferred to the untraceable crypto wallet."
+  },
+  {
+    "message_id": "cy_002",
+    "conversation_id": "cy_001",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:00:30Z",
+    "message_text": "Authorize the next phase of the project: the encryption deployment. We must only speak on the secure line."
+  },
+  {
+    "message_id": "cy_003",
+    "conversation_id": "cy_002",
+    "sender": "Alpha",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:01:00Z",
+    "message_text": "Take care of the loose end who tried to trace the funds. The transaction must be untraceable."
+  },
+  {
+    "message_id": "cy_004",
+    "conversation_id": "cy_003",
+    "sender": "Bravo",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T14:02:00Z",
+    "message_text": "We need to acquire the necessary zero-day exploits for the job. Coordinate the server access at the rendezvous point."
+  },
+  {
+    "message_id": "cy_005",
+    "conversation_id": "cy_003",
+    "sender": "Delta",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:03:30Z",
+    "message_text": "Report your status as soon as you are in position. Initial access gained."
+  },
+  {
+    "message_id": "cy_006",
+    "conversation_id": "cy_004",
+    "sender": "Charlie",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T14:04:00Z",
+    "message_text": "I need a new set of clean VPN credentials. Finalize the schedule for the data exfiltration."
+  },
+  {
+    "message_id": "cy_007",
+    "conversation_id": "cy_004",
+    "sender": "Echo",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:05:15Z",
+    "message_text": "The operation is complete. Data is secure and accounted for."
+  },
+  {
+    "message_id": "cy_008",
+    "conversation_id": "cy_005",
+    "sender": "Victor",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T14:06:00Z",
+    "message_text": "Make sure the ransomware package deploys safely. Source the untraceable VPS we talked about."
+  },
+  {
+    "message_id": "cy_009",
+    "conversation_id": "cy_005",
+    "sender": "Foxtrot",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:07:30Z",
+    "message_text": "Ransomware deployed successfully. Returning to offline status."
+  },
+  {
+    "message_id": "cy_010",
+    "conversation_id": "cy_006",
+    "sender": "Alpha",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:08:00Z",
+    "message_text": "Ensure his full cooperation by any means necessary. The funds have been deposited into the offshore crypto account."
+  },
+  {
+    "message_id": "cy_011",
+    "conversation_id": "cy_007",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T14:09:00Z",
+    "message_text": "Move the encrypted files to a secure location. Send a clear message so they won't forget their place."
+  },
+  {
+    "message_id": "cy_012",
+    "conversation_id": "cy_007",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:10:30Z",
+    "message_text": "We have encountered an unexpected complication with the firewall. Need new instructions."
+  },
+  {
+    "message_id": "cy_013",
+    "conversation_id": "cy_008",
+    "sender": "Charlie",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T14:11:00Z",
+    "message_text": "Handle the situation immediately and report back. The transport is arranged for the exfiltrated data."
+  },
+  {
+    "message_id": "cy_014",
+    "conversation_id": "cy_008",
+    "sender": "Delta",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:12:15Z",
+    "message_text": "Operation is complete. Returning to the rendezvous point."
+  },
+  {
+    "message_id": "cy_015",
+    "conversation_id": "cy_009",
+    "sender": "Victor",
+    "receiver": "Golf",
+    "timestamp": "2023-12-01T14:13:00Z",
+    "message_text": "The tools have been procured (new tunneling software). Keep a low profile and avoid drawing attention."
+  },
+  {
+    "message_id": "cy_016",
+    "conversation_id": "cy_009",
+    "sender": "Golf",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:14:30Z",
+    "message_text": "The target system is under surveillance. Status is secure."
+  },
+  {
+    "message_id": "cy_017",
+    "conversation_id": "cy_010",
+    "sender": "Willow",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T14:15:00Z",
+    "message_text": "Wipe the log files clean after the job is done. Coordinate the final data drop at the rendezvous point."
+  },
+  {
+    "message_id": "cy_018",
+    "conversation_id": "cy_010",
+    "sender": "Foxtrot",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:16:15Z",
+    "message_text": "All assets are secure and accounted for. Standby."
+  },
+  {
+    "message_id": "cy_019",
+    "conversation_id": "cy_011",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:17:00Z",
+    "message_text": "Settle the accounts by the end of the week. Make him understand the consequences of failing."
+  },
+  {
+    "message_id": "cy_020",
+    "conversation_id": "cy_012",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:18:30Z",
+    "message_text": "Delete this conversation after you have read it. Proceed with the plan as we discussed."
+  },
+  {
+    "message_id": "cy_021",
+    "conversation_id": "cy_013",
+    "sender": "Bravo",
+    "receiver": "Hotel",
+    "timestamp": "2023-12-01T14:19:00Z",
+    "message_text": "Finalize the schedule for the drop-off of the decryption key. You need to get the job done now."
+  },
+  {
+    "message_id": "cy_022",
+    "conversation_id": "cy_013",
+    "sender": "Hotel",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:20:15Z",
+    "message_text": "The package has been delivered successfully. All clear on the dark web drop."
+  },
+  {
+    "message_id": "cy_023",
+    "conversation_id": "cy_014",
+    "sender": "Charlie",
+    "receiver": "Golf",
+    "timestamp": "2023-12-01T14:21:00Z",
+    "message_text": "Source the untraceable VPS we talked about. Handle the situation immediately and report back."
+  },
+  {
+    "message_id": "cy_024",
+    "conversation_id": "cy_014",
+    "sender": "Golf",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:22:30Z",
+    "message_text": "We have encountered an unexpected complication. Need new instructions."
+  },
+  {
+    "message_id": "cy_025",
+    "conversation_id": "cy_015",
+    "sender": "Victor",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T14:23:00Z",
+    "message_text": "The tools have been procured. Make sure the ransomware package deploys safely."
+  },
+  {
+    "message_id": "cy_026",
+    "conversation_id": "cy_015",
+    "sender": "Echo",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:24:15Z",
+    "message_text": "Ransomware deployed successfully. All systems are green."
+  },
+  {
+    "message_id": "cy_027",
+    "conversation_id": "cy_016",
+    "sender": "Willow",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T14:25:00Z",
+    "message_text": "We need to acquire the necessary zero-day exploits for the job. Keep a low profile and avoid drawing attention."
+  },
+  {
+    "message_id": "cy_028",
+    "conversation_id": "cy_016",
+    "sender": "Delta",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:26:30Z",
+    "message_text": "All assets are secure and accounted for. Standby."
+  },
+  {
+    "message_id": "cy_029",
+    "conversation_id": "cy_017",
+    "sender": "Alpha",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:27:00Z",
+    "message_text": "Green-light the operation. Collect the full payment upon delivery."
+  },
+  {
+    "message_id": "cy_030",
+    "conversation_id": "cy_018",
+    "sender": "Alpha",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:28:15Z",
+    "message_text": "We need to neutralize the threat before it grows. Use the burner phone for this communication."
+  },
+  {
+    "message_id": "cy_031",
+    "conversation_id": "cy_019",
+    "sender": "Bravo",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T14:29:00Z",
+    "message_text": "The transport is arranged for the exfiltrated data. I need a new set of clean VPN credentials."
+  },
+  {
+    "message_id": "cy_032",
+    "conversation_id": "cy_019",
+    "sender": "Foxtrot",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:30:30Z",
+    "message_text": "Operation is complete. Returning to the secure location."
+  },
+  {
+    "message_id": "cy_033",
+    "conversation_id": "cy_020",
+    "sender": "Charlie",
+    "receiver": "Hotel",
+    "timestamp": "2023-12-01T14:31:00Z",
+    "message_text": "Source the untraceable VPS we talked about. Finalize the schedule for the decryption key drop-off."
+  },
+  {
+    "message_id": "cy_034",
+    "conversation_id": "cy_020",
+    "sender": "Hotel",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:32:15Z",
+    "message_text": "The package has been delivered successfully. All clear."
+  },
+  {
+    "message_id": "cy_035",
+    "conversation_id": "cy_021",
+    "sender": "Victor",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T14:33:00Z",
+    "message_text": "Handle the situation immediately and report back. The transport is arranged for the data."
+  },
+  {
+    "message_id": "cy_036",
+    "conversation_id": "cy_021",
+    "sender": "Delta",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:34:30Z",
+    "message_text": "The target system is under surveillance. Status is secure."
+  },
+  {
+    "message_id": "cy_037",
+    "conversation_id": "cy_022",
+    "sender": "Willow",
+    "receiver": "Golf",
+    "timestamp": "2023-12-01T14:35:00Z",
+    "message_text": "Coordinate the server access at the rendezvous point. Make sure the package arrives safely."
+  },
+  {
+    "message_id": "cy_038",
+    "conversation_id": "cy_022",
+    "sender": "Golf",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:36:15Z",
+    "message_text": "All assets are secure and accounted for. Proceeding with the original plan."
+  },
+  {
+    "message_id": "cy_039",
+    "conversation_id": "cy_023",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:37:00Z",
+    "message_text": "We need to launder the money through the usual channels. Make him understand the consequences of failing."
+  },
+  {
+    "message_id": "cy_040",
+    "conversation_id": "cy_024",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:38:30Z",
+    "message_text": "Confirm the payment has been transferred. You know what needs to be done."
+  },
+  {
+    "message_id": "cy_041",
+    "conversation_id": "cy_025",
+    "sender": "Bravo",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T14:39:00Z",
+    "message_text": "Source the untraceable VPS we talked about. Move the encrypted files to a secure location."
+  },
+  {
+    "message_id": "cy_042",
+    "conversation_id": "cy_025",
+    "sender": "Echo",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:40:15Z",
+    "message_text": "We have encountered an unexpected complication. Need new instructions."
+  },
+  {
+    "message_id": "cy_043",
+    "conversation_id": "cy_026",
+    "sender": "Charlie",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T14:41:00Z",
+    "message_text": "Finalize the schedule for the data exfiltration. I need a new set of clean VPN credentials."
+  },
+  {
+    "message_id": "cy_044",
+    "conversation_id": "cy_026",
+    "sender": "Foxtrot",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:42:30Z",
+    "message_text": "The package has been delivered successfully. Returning to offline status."
+  },
+  {
+    "message_id": "cy_045",
+    "conversation_id": "cy_027",
+    "sender": "Victor",
+    "receiver": "Hotel",
+    "timestamp": "2023-12-01T14:43:00Z",
+    "message_text": "The delivery of the decryption key will happen tonight. Use the burner phone for this communication."
+  },
+  {
+    "message_id": "cy_046",
+    "conversation_id": "cy_027",
+    "sender": "Hotel",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:44:15Z",
+    "message_text": "Target is under surveillance. Status is secure."
+  },
+  {
+    "message_id": "cy_047",
+    "conversation_id": "cy_028",
+    "sender": "Willow",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T14:45:00Z",
+    "message_text": "Wipe the log files clean after the job is done. Coordinate the final data drop at the rendezvous point."
+  },
+  {
+    "message_id": "cy_048",
+    "conversation_id": "cy_028",
+    "sender": "Delta",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:46:30Z",
+    "message_text": "The operation is complete. Returning to the secure location."
+  },
+  {
+    "message_id": "cy_049",
+    "conversation_id": "cy_029",
+    "sender": "Alpha",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:47:00Z",
+    "message_text": "Proceed with the plan as we discussed. He needs a firm reminder of who is in charge."
+  },
+  {
+    "message_id": "cy_050",
+    "conversation_id": "cy_030",
+    "sender": "Alpha",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:48:15Z",
+    "message_text": "They might be listening, be careful what you say. The transaction must be untraceable."
+  },
+  {
+    "message_id": "cy_051",
+    "conversation_id": "cy_031",
+    "sender": "Bravo",
+    "receiver": "Golf",
+    "timestamp": "2023-12-01T14:49:00Z",
+    "message_text": "The transport is arranged for the exfiltrated data. Coordinate the server access at the rendezvous point."
+  },
+  {
+    "message_id": "cy_052",
+    "conversation_id": "cy_031",
+    "sender": "Golf",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:50:30Z",
+    "message_text": "The target system is under surveillance. Status is nominal."
+  },
+  {
+    "message_id": "cy_053",
+    "conversation_id": "cy_032",
+    "sender": "Charlie",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T14:51:00Z",
+    "message_text": "Source the untraceable VPS we talked about. Make sure the ransomware package deploys safely."
+  },
+  {
+    "message_id": "cy_054",
+    "conversation_id": "cy_032",
+    "sender": "Echo",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:52:15Z",
+    "message_text": "Ransomware deployed successfully. All assets are secure and accounted for."
+  },
+  {
+    "message_id": "cy_055",
+    "conversation_id": "cy_033",
+    "sender": "Victor",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T14:53:00Z",
+    "message_text": "The tools have been procured. Handle the situation immediately and report back."
+  },
+  {
+    "message_id": "cy_056",
+    "conversation_id": "cy_033",
+    "sender": "Foxtrot",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T14:54:30Z",
+    "message_text": "The package has been delivered successfully. Returning to offline status."
+  },
+  {
+    "message_id": "cy_057",
+    "conversation_id": "cy_034",
+    "sender": "Willow",
+    "receiver": "Hotel",
+    "timestamp": "2023-12-01T14:55:00Z",
+    "message_text": "Finalize the schedule for the decryption key drop-off. You know what needs to be done."
+  },
+  {
+    "message_id": "cy_058",
+    "conversation_id": "cy_034",
+    "sender": "Hotel",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T14:56:15Z",
+    "message_text": "The operation is complete. All clear on the dark web drop."
+  },
+  {
+    "message_id": "cy_059",
+    "conversation_id": "cy_035",
+    "sender": "Alpha",
+    "receiver": "Bravo",
+    "timestamp": "2023-12-01T14:57:00Z",
+    "message_text": "Ensure his full cooperation by any means necessary. The funds have been deposited into the offshore account."
+  },
+  {
+    "message_id": "cy_060",
+    "conversation_id": "cy_036",
+    "sender": "Alpha",
+    "receiver": "Charlie",
+    "timestamp": "2023-12-01T14:58:30Z",
+    "message_text": "We must only speak on the secure line. Settle the accounts by the end of the week."
+  },
+  {
+    "message_id": "cy_061",
+    "conversation_id": "cy_037",
+    "sender": "Bravo",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T14:59:00Z",
+    "message_text": "Move the encrypted files to a secure location. The transport is arranged for the exfiltrated data."
+  },
+  {
+    "message_id": "cy_062",
+    "conversation_id": "cy_038",
+    "sender": "Charlie",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T15:00:15Z",
+    "message_text": "I need a new set of clean VPN credentials. Coordinate the server access at the rendezvous point."
+  },
+  {
+    "message_id": "cy_063",
+    "conversation_id": "cy_039",
+    "sender": "Victor",
+    "receiver": "Golf",
+    "timestamp": "2023-12-01T15:01:00Z",
+    "message_text": "We need to acquire the necessary zero-day exploits for the job. Finalize the schedule for the data exfiltration."
+  },
+  {
+    "message_id": "cy_064",
+    "conversation_id": "cy_040",
+    "sender": "Willow",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T15:02:30Z",
+    "message_text": "Source the untraceable VPS we talked about. Keep a low profile and avoid drawing attention."
+  },
+  {
+    "message_id": "cy_065",
+    "conversation_id": "cy_041",
+    "sender": "Alpha",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T15:03:00Z",
+    "message_text": "Delete this conversation after you have read it. We need to neutralize the threat before it grows."
+  },
+  {
+    "message_id": "cy_066",
+    "conversation_id": "cy_042",
+    "sender": "Alpha",
+    "receiver": "Willow",
+    "timestamp": "2023-12-01T15:04:15Z",
+    "message_text": "Collect the full payment upon delivery. Proceed with the plan as we discussed."
+  },
+  {
+    "message_id": "cy_067",
+    "conversation_id": "cy_043",
+    "sender": "Bravo",
+    "receiver": "Hotel",
+    "timestamp": "2023-12-01T15:05:00Z",
+    "message_text": "Move the encrypted files to a secure location. The transport is arranged for the data."
+  },
+  {
+    "message_id": "cy_068",
+    "conversation_id": "cy_044",
+    "sender": "Charlie",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T15:06:30Z",
+    "message_text": "Handle the situation immediately and report back. The delivery of the decryption key will happen tonight."
+  },
+  {
+    "message_id": "cy_069",
+    "conversation_id": "cy_045",
+    "sender": "Victor",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T15:07:00Z",
+    "message_text": "Finalize the schedule for the data exfiltration. Make sure the package arrives safely."
+  },
+  {
+    "message_id": "cy_070",
+    "conversation_id": "cy_046",
+    "sender": "Willow",
+    "receiver": "Echo",
+    "timestamp": "2023-12-01T15:08:15Z",
+    "message_text": "Coordinate the final data drop at the rendezvous point. You need to get the job done now."
+  },
+  {
+    "message_id": "cy_071",
+    "conversation_id": "cy_047",
+    "sender": "Hotel",
+    "receiver": "Golf",
+    "timestamp": "2023-12-01T15:09:00Z",
+    "message_text": "Routine check. The server seems clean."
+  },
+  {
+    "message_id": "cy_072",
+    "conversation_id": "cy_048",
+    "sender": "Delta",
+    "receiver": "Foxtrot",
+    "timestamp": "2023-12-01T15:10:30Z",
+    "message_text": "Just confirming the backdoor is still open."
+  },
+  {
+    "message_id": "cy_073",
+    "conversation_id": "cy_049",
+    "sender": "Echo",
+    "receiver": "Hotel",
+    "timestamp": "2023-12-01T15:11:00Z",
+    "message_text": "The operation is complete. All clear."
+  },
+  {
+    "message_id": "cy_074",
+    "conversation_id": "cy_050",
+    "sender": "Golf",
+    "receiver": "Delta",
+    "timestamp": "2023-12-01T15:12:15Z",
+    "message_text": "Nothing suspicious to report."
+  },
+  {
+    "message_id": "cy_075",
+    "conversation_id": "cy_051",
+    "sender": "Alpha",
+    "receiver": "Victor",
+    "timestamp": "2023-12-01T15:13:00Z",
+    "message_text": "Take care of the loose end. Confirm the payment has been transferred."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "message_id": "cf_001",
+    "conversation_id": "cf_001",
+    "sender": "Boss",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:00:00Z",
+    "message_text": "Authorize the next phase of the project immediately. The funds have been deposited into the offshore account for the printing supplies."
+  },
+  {
+    "message_id": "cf_002",
+    "conversation_id": "cf_001",
+    "sender": "Boss",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:00:30Z",
+    "message_text": "You need to get the job done now. Make him understand the consequences of failing to meet the quota."
+  },
+  {
+    "message_id": "cf_003",
+    "conversation_id": "cf_002",
+    "sender": "Boss",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:01:00Z",
+    "message_text": "Green-light the operation. We must only speak on the secure line when discussing plate serials."
+  },
+  {
+    "message_id": "cf_004",
+    "conversation_id": "cf_003",
+    "sender": "Ace",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T11:02:00Z",
+    "message_text": "Coordinate the transfer route at the rendezvous point. We need to acquire the necessary security paper for the job."
+  },
+  {
+    "message_id": "cf_005",
+    "conversation_id": "cf_003",
+    "sender": "Guard",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:03:30Z",
+    "message_text": "Report your status as soon as you are in position. The printing press is under surveillance."
+  },
+  {
+    "message_id": "cf_006",
+    "conversation_id": "cf_004",
+    "sender": "Bishop",
+    "receiver": "Hawk",
+    "timestamp": "2024-03-01T11:04:00Z",
+    "message_text": "I need a new set of clean distribution labels. Finalize the schedule for the distribution drop-off."
+  },
+  {
+    "message_id": "cf_007",
+    "conversation_id": "cf_004",
+    "sender": "Hawk",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:05:15Z",
+    "message_text": "The delivery of the goods will happen tonight. All bundles are secure and accounted for."
+  },
+  {
+    "message_id": "cf_008",
+    "conversation_id": "cf_005",
+    "sender": "Czar",
+    "receiver": "Iris",
+    "timestamp": "2024-03-01T11:06:00Z",
+    "message_text": "Make sure the package (the plates) arrives safely. Source the untraceable ink supplier we talked about."
+  },
+  {
+    "message_id": "cf_009",
+    "conversation_id": "cf_005",
+    "sender": "Iris",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:07:30Z",
+    "message_text": "The package has been delivered successfully. Returning to the factory."
+  },
+  {
+    "message_id": "cf_010",
+    "conversation_id": "cf_006",
+    "sender": "Boss",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:08:00Z",
+    "message_text": "Take care of the loose end who tried to trace the serials. We need to launder the money through the usual channels immediately."
+  },
+  {
+    "message_id": "cf_011",
+    "conversation_id": "cf_007",
+    "sender": "Ace",
+    "receiver": "Hawk",
+    "timestamp": "2024-03-01T11:09:00Z",
+    "message_text": "Move the merchandise (forged currency) to a secure location. Send a clear message so they won't forget their place."
+  },
+  {
+    "message_id": "cf_012",
+    "conversation_id": "cf_007",
+    "sender": "Hawk",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:10:30Z",
+    "message_text": "We have encountered an unexpected complication with the border checkpoint. Need new instructions."
+  },
+  {
+    "message_id": "cf_013",
+    "conversation_id": "cf_008",
+    "sender": "Bishop",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T11:11:00Z",
+    "message_text": "Handle the situation immediately and report back. The transport is arranged for the finished product."
+  },
+  {
+    "message_id": "cf_014",
+    "conversation_id": "cf_008",
+    "sender": "Guard",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:12:15Z",
+    "message_text": "Operation is complete. Returning to the main warehouse."
+  },
+  {
+    "message_id": "cf_015",
+    "conversation_id": "cf_009",
+    "sender": "Czar",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T11:13:00Z",
+    "message_text": "The tools have been procured (UV lamps). Keep a low profile and avoid drawing attention."
+  },
+  {
+    "message_id": "cf_016",
+    "conversation_id": "cf_009",
+    "sender": "Jet",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:14:30Z",
+    "message_text": "The target market is under surveillance. Status is secure."
+  },
+  {
+    "message_id": "cf_017",
+    "conversation_id": "cf_010",
+    "sender": "Dean",
+    "receiver": "King",
+    "timestamp": "2024-03-01T11:15:00Z",
+    "message_text": "Wipe the printing software clean after the shift is over. Coordinate the final distribution network exchange."
+  },
+  {
+    "message_id": "cf_018",
+    "conversation_id": "cf_010",
+    "sender": "King",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:16:15Z",
+    "message_text": "All bundles are secure and accounted for. Standby for next location."
+  },
+  {
+    "message_id": "cf_019",
+    "conversation_id": "cf_011",
+    "sender": "Boss",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:17:00Z",
+    "message_text": "Settle the accounts by the end of the week. Ensure his full cooperation by any means necessary."
+  },
+  {
+    "message_id": "cf_020",
+    "conversation_id": "cf_012",
+    "sender": "Boss",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:18:30Z",
+    "message_text": "Delete this conversation after you have read it. Proceed with the mass production plan as we discussed."
+  },
+  {
+    "message_id": "cf_021",
+    "conversation_id": "cf_013",
+    "sender": "Ace",
+    "receiver": "Hawk",
+    "timestamp": "2024-03-01T11:19:00Z",
+    "message_text": "Source the untraceable security paper we talked about. You need to get the job done now."
+  },
+  {
+    "message_id": "cf_022",
+    "conversation_id": "cf_013",
+    "sender": "Hawk",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:20:15Z",
+    "message_text": "We have encountered an unexpected complication. Need new instructions."
+  },
+  {
+    "message_id": "cf_023",
+    "conversation_id": "cf_014",
+    "sender": "Bishop",
+    "receiver": "Iris",
+    "timestamp": "2024-03-01T11:21:00Z",
+    "message_text": "The transport is arranged for the finished product. We need to acquire the necessary security paper for the job."
+  },
+  {
+    "message_id": "cf_024",
+    "conversation_id": "cf_014",
+    "sender": "Iris",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:22:30Z",
+    "message_text": "The bundle has been delivered successfully. Waiting for final extraction."
+  },
+  {
+    "message_id": "cf_025",
+    "conversation_id": "cf_015",
+    "sender": "Czar",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T11:23:00Z",
+    "message_text": "Handle the situation immediately and report back. Make sure the plates arrive safely."
+  },
+  {
+    "message_id": "cf_026",
+    "conversation_id": "cf_015",
+    "sender": "Jet",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:24:15Z",
+    "message_text": "Operation is complete. All systems are green."
+  },
+  {
+    "message_id": "cf_027",
+    "conversation_id": "cf_016",
+    "sender": "Dean",
+    "receiver": "King",
+    "timestamp": "2024-03-01T11:25:00Z",
+    "message_text": "Finalize the schedule for the distribution network drop-off. I need a new set of clean distribution labels."
+  },
+  {
+    "message_id": "cf_028",
+    "conversation_id": "cf_016",
+    "sender": "King",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:26:30Z",
+    "message_text": "The delivery of the goods will happen tonight. Status is nominal."
+  },
+  {
+    "message_id": "cf_029",
+    "conversation_id": "cf_017",
+    "sender": "Boss",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:27:00Z",
+    "message_text": "The transaction must be untraceable. We need to neutralize the threat before it grows."
+  },
+  {
+    "message_id": "cf_030",
+    "conversation_id": "cf_018",
+    "sender": "Boss",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:28:15Z",
+    "message_text": "He needs a firm reminder of who is in charge. Collect the full payment upon delivery."
+  },
+  {
+    "message_id": "cf_031",
+    "conversation_id": "cf_019",
+    "sender": "Ace",
+    "receiver": "Iris",
+    "timestamp": "2024-03-01T11:29:00Z",
+    "message_text": "The tools have been procured. Move the merchandise (forged currency) to a secure location."
+  },
+  {
+    "message_id": "cf_032",
+    "conversation_id": "cf_019",
+    "sender": "Iris",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:30:30Z",
+    "message_text": "The printing press is under surveillance. Everything clear."
+  },
+  {
+    "message_id": "cf_033",
+    "conversation_id": "cf_020",
+    "sender": "Bishop",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T11:31:00Z",
+    "message_text": "Coordinate the transfer route at the rendezvous point. Keep a low profile and avoid drawing attention."
+  },
+  {
+    "message_id": "cf_034",
+    "conversation_id": "cf_020",
+    "sender": "Jet",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:32:15Z",
+    "message_text": "All bundles are secure and accounted for. Standby."
+  },
+  {
+    "message_id": "cf_035",
+    "conversation_id": "cf_021",
+    "sender": "Czar",
+    "receiver": "King",
+    "timestamp": "2024-03-01T11:33:00Z",
+    "message_text": "Source the untraceable ink supplier we talked about. The transport is arranged for the plates."
+  },
+  {
+    "message_id": "cf_036",
+    "conversation_id": "cf_021",
+    "sender": "King",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:34:30Z",
+    "message_text": "Report your status as soon as you are in position. Target is clear."
+  },
+  {
+    "message_id": "cf_037",
+    "conversation_id": "cf_022",
+    "sender": "Dean",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T11:35:00Z",
+    "message_text": "We need to acquire the necessary security paper for the job. Handle the situation immediately and report back."
+  },
+  {
+    "message_id": "cf_038",
+    "conversation_id": "cf_022",
+    "sender": "Guard",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:36:15Z",
+    "message_text": "We have encountered an unexpected complication with the serial numbers. Need new instructions."
+  },
+  {
+    "message_id": "cf_039",
+    "conversation_id": "cf_023",
+    "sender": "Boss",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:37:00Z",
+    "message_text": "Proceed with the plan as we discussed. Confirm the payment has been transferred for the distribution."
+  },
+  {
+    "message_id": "cf_040",
+    "conversation_id": "cf_024",
+    "sender": "Boss",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:38:30Z",
+    "message_text": "Ensure his full cooperation by any means necessary. You know what needs to be done."
+  },
+  {
+    "message_id": "cf_041",
+    "conversation_id": "cf_025",
+    "sender": "Ace",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T11:39:00Z",
+    "message_text": "Finalize the schedule for the distribution drop-off. I need a new set of clean distribution labels."
+  },
+  {
+    "message_id": "cf_042",
+    "conversation_id": "cf_025",
+    "sender": "Jet",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:40:15Z",
+    "message_text": "The delivery of the goods will happen tonight. Status: Green."
+  },
+  {
+    "message_id": "cf_043",
+    "conversation_id": "cf_026",
+    "sender": "Bishop",
+    "receiver": "King",
+    "timestamp": "2024-03-01T11:41:00Z",
+    "message_text": "Move the merchandise (forged currency) to a secure location. Coordinate the final distribution network exchange."
+  },
+  {
+    "message_id": "cf_044",
+    "conversation_id": "cf_026",
+    "sender": "King",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:42:30Z",
+    "message_text": "The bundle has been delivered successfully. Operation is complete."
+  },
+  {
+    "message_id": "cf_045",
+    "conversation_id": "cf_027",
+    "sender": "Czar",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T11:43:00Z",
+    "message_text": "The tools have been procured. Make sure the plates arrive safely."
+  },
+  {
+    "message_id": "cf_046",
+    "conversation_id": "cf_027",
+    "sender": "Guard",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:44:15Z",
+    "message_text": "The printing press is under surveillance. Everything clear."
+  },
+  {
+    "message_id": "cf_047",
+    "conversation_id": "cf_028",
+    "sender": "Dean",
+    "receiver": "Hawk",
+    "timestamp": "2024-03-01T11:45:00Z",
+    "message_text": "Source the untraceable ink supplier we talked about. Wipe the printing software clean after the shift is over."
+  },
+  {
+    "message_id": "cf_048",
+    "conversation_id": "cf_028",
+    "sender": "Hawk",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:46:30Z",
+    "message_text": "All bundles are secure and accounted for. Returning to the factory."
+  },
+  {
+    "message_id": "cf_049",
+    "conversation_id": "cf_029",
+    "sender": "Boss",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:47:00Z",
+    "message_text": "The transaction must be untraceable. Take care of the loose end."
+  },
+  {
+    "message_id": "cf_050",
+    "conversation_id": "cf_030",
+    "sender": "Boss",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:48:15Z",
+    "message_text": "We need to launder the money through the usual channels. They might be listening, be careful what you say."
+  },
+  {
+    "message_id": "cf_051",
+    "conversation_id": "cf_031",
+    "sender": "Ace",
+    "receiver": "King",
+    "timestamp": "2024-03-01T11:49:00Z",
+    "message_text": "The transport is arranged for the finished product. Handle the situation immediately and report back."
+  },
+  {
+    "message_id": "cf_052",
+    "conversation_id": "cf_031",
+    "sender": "King",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T11:50:30Z",
+    "message_text": "We have encountered an unexpected complication with the serial numbers. Need new instructions."
+  },
+  {
+    "message_id": "cf_053",
+    "conversation_id": "cf_032",
+    "sender": "Bishop",
+    "receiver": "Iris",
+    "timestamp": "2024-03-01T11:51:00Z",
+    "message_text": "Finalize the schedule for the distribution drop-off. You need to get the job done now."
+  },
+  {
+    "message_id": "cf_054",
+    "conversation_id": "cf_032",
+    "sender": "Iris",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T11:52:15Z",
+    "message_text": "Operation is complete. All systems are green."
+  },
+  {
+    "message_id": "cf_055",
+    "conversation_id": "cf_033",
+    "sender": "Czar",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T11:53:00Z",
+    "message_text": "We need to acquire the necessary security paper for the job. Coordinate the transfer route at the rendezvous point."
+  },
+  {
+    "message_id": "cf_056",
+    "conversation_id": "cf_033",
+    "sender": "Jet",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:54:30Z",
+    "message_text": "The bundle has been delivered successfully. Returning to base."
+  },
+  {
+    "message_id": "cf_057",
+    "conversation_id": "cf_034",
+    "sender": "Dean",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T11:55:00Z",
+    "message_text": "Move the merchandise (forged currency) to a secure location. Do not mention this to anyone outside the circle."
+  },
+  {
+    "message_id": "cf_058",
+    "conversation_id": "cf_034",
+    "sender": "Guard",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:56:15Z",
+    "message_text": "All bundles are secure and accounted for. Proceeding with the original plan."
+  },
+  {
+    "message_id": "cf_059",
+    "conversation_id": "cf_035",
+    "sender": "Boss",
+    "receiver": "Czar",
+    "timestamp": "2024-03-01T11:57:00Z",
+    "message_text": "Collect the full payment upon delivery. Authorize the next phase of the project."
+  },
+  {
+    "message_id": "cf_060",
+    "conversation_id": "cf_036",
+    "sender": "Boss",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T11:58:30Z",
+    "message_text": "Green-light the operation. He needs a firm reminder of who is in charge."
+  },
+  {
+    "message_id": "cf_061",
+    "conversation_id": "cf_037",
+    "sender": "Ace",
+    "receiver": "Iris",
+    "timestamp": "2024-03-01T11:59:00Z",
+    "message_text": "The transport is arranged for the finished product. Source the untraceable security paper we talked about."
+  },
+  {
+    "message_id": "cf_062",
+    "conversation_id": "cf_038",
+    "sender": "Bishop",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T12:00:15Z",
+    "message_text": "I need a new set of clean distribution labels. Make sure the package arrives safely."
+  },
+  {
+    "message_id": "cf_063",
+    "conversation_id": "cf_039",
+    "sender": "Czar",
+    "receiver": "King",
+    "timestamp": "2024-03-01T12:01:00Z",
+    "message_text": "Handle the situation immediately and report back. The tools have been procured."
+  },
+  {
+    "message_id": "cf_064",
+    "conversation_id": "cf_040",
+    "sender": "Dean",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T12:02:30Z",
+    "message_text": "Coordinate the final distribution network exchange. We need to acquire the necessary security paper for the job."
+  },
+  {
+    "message_id": "cf_065",
+    "conversation_id": "cf_041",
+    "sender": "Boss",
+    "receiver": "Ace",
+    "timestamp": "2024-03-01T12:03:00Z",
+    "message_text": "We need to neutralize the threat before it grows. Confirm the payment has been transferred."
+  },
+  {
+    "message_id": "cf_066",
+    "conversation_id": "cf_042",
+    "sender": "Boss",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T12:04:15Z",
+    "message_text": "Delete this conversation after you have read it. The transaction must be untraceable."
+  },
+  {
+    "message_id": "cf_067",
+    "conversation_id": "cf_043",
+    "sender": "Ace",
+    "receiver": "Hawk",
+    "timestamp": "2024-03-01T12:05:00Z",
+    "message_text": "Finalize the schedule for the distribution drop-off. You need to get the job done now."
+  },
+  {
+    "message_id": "cf_068",
+    "conversation_id": "cf_044",
+    "sender": "Bishop",
+    "receiver": "Iris",
+    "timestamp": "2024-03-01T12:06:30Z",
+    "message_text": "Source the untraceable ink supplier we talked about. Handle the situation immediately and report back."
+  },
+  {
+    "message_id": "cf_069",
+    "conversation_id": "cf_045",
+    "sender": "Czar",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T12:07:00Z",
+    "message_text": "Move the merchandise (forged currency) to a secure location. Make sure the package arrives safely."
+  },
+  {
+    "message_id": "cf_070",
+    "conversation_id": "cf_046",
+    "sender": "Dean",
+    "receiver": "King",
+    "timestamp": "2024-03-01T12:08:15Z",
+    "message_text": "Coordinate the transfer route at the rendezvous point. Wipe the printing software clean after the shift is over."
+  },
+  {
+    "message_id": "cf_071",
+    "conversation_id": "cf_047",
+    "sender": "Boss",
+    "receiver": "Dean",
+    "timestamp": "2024-03-01T12:09:00Z",
+    "message_text": "Confirm the payment has been transferred. Proceed with the plan as we discussed."
+  },
+  {
+    "message_id": "cf_072",
+    "conversation_id": "cf_048",
+    "sender": "Ace",
+    "receiver": "Bishop",
+    "timestamp": "2024-03-01T12:10:30Z",
+    "message_text": "Routine check. Is the paper quality adequate?"
+  },
+  {
+    "message_id": "cf_073",
+    "conversation_id": "cf_049",
+    "sender": "Guard",
+    "receiver": "Hawk",
+    "timestamp": "2024-03-01T12:11:00Z",
+    "message_text": "The transfer went smoothly. Heading back now."
+  },
+  {
+    "message_id": "cf_074",
+    "conversation_id": "cf_050",
+    "sender": "Iris",
+    "receiver": "Jet",
+    "timestamp": "2024-03-01T12:12:15Z",
+    "message_text": "Need to adjust the serial numbers on the next batch."
+  },
+  {
+    "message_id": "cf_075",
+    "conversation_id": "cf_051",
+    "sender": "King",
+    "receiver": "Guard",
+    "timestamp": "2024-03-01T12:13:00Z",
+    "message_text": "The printing press is warm. Everything looks ready."
+  }
+]
